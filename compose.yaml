@@ -1,0 +1,14 @@
+name: modbus-influxdb-demo
+
+services:
+  influxdb:
+    image: influxdb:2.9.0
+    ports:
+      - "127.0.0.1:8086:8086"
+    volumes:
+      - influx_data:/var/lib/influxdb2
+      - influx_config:/etc/influxdb2
+
+volumes:
+  influx_data:
+  influx_config:
